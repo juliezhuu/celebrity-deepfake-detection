@@ -7,10 +7,10 @@ evaluation with detailed metrics, and early stopping logic.
 
 import torch
 import torch.nn as nn
-import numpy as np
 from torch.optim import AdamW
 from torch.optim.lr_scheduler import CosineAnnealingLR
 from torch.utils.data import DataLoader
+import numpy as np
 from tqdm import tqdm
 
 
