@@ -1,4 +1,4 @@
-"""Setup script for celebrity-deepfake-detection."""
+"""Setup script for our celebrity-deepfake-detection."""
 
 from setuptools import setup, find_packages
 
