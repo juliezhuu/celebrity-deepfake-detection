@@ -1,21 +1,42 @@
 # Python
 __pycache__/
 *.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
 .env
 .venv/
+venv/
+env/
 
 # Jupyter
 .ipynb_checkpoints/
 
 # OS
 .DS_Store
+Thumbs.db
+.DS_Store?
 
-# Data (do not upload datasets)
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data (large files — download separately)
 data/
 frames/
 videos/
 
-# Model artifacts
+# Model artifacts (large files)
 *.pt
 *.pth
 *.ckpt
+*.bin
+
+# Conda
+.conda/
+
+# Results (regenerate from notebooks)
+results/
