@@ -254,6 +254,6 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 <div align="center">
 
-**[Read the Full Article on Medium](https://medium.com/@juliezhu)** · **[View on GitHub](https://github.com/juliezhuu/celebrity-deepfake-detection)**
+**[Read the Full Article on Medium](https://medium.com/@yunyun.zhu/seeing-through-celebrity-deepfakes-408da821aafe)** · **[View on GitHub](https://github.com/juliezhuu/celebrity-deepfake-detection)**
 
 </div>
