@@ -52,7 +52,7 @@ This project investigates **celebrity deepfake image detection** using a **trans
 ### Training Curves & Evaluation Visualizations
 
 <div align="center">
-<img src="assets/training_results.png" alt="Training Results" width="850"/>
+<img src="assets/training_results.png" alt="Training Results" width="700"/>
 </div>
 
 *Training and validation loss/accuracy curves, confusion matrices, ROC curve, precision-recall curve, and metrics summary.*
