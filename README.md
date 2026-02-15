@@ -55,7 +55,7 @@ This project investigates **celebrity deepfake image detection** using a **trans
 <img src="assets/training_results.png" alt="Training Results" width="850"/>
 </div>
 
-*Training and validation loss/accuracy curves, confusion matrices, ROC curve, precision-recall curve, prediction distributions, and metrics summary.*
+*Training and validation loss/accuracy curves, confusion matrices, ROC curve, precision-recall curve, and metrics summary.*
 
 ### Explainability Visualizations
 
@@ -180,7 +180,7 @@ label = prediction.logits.argmax(dim=1)  # 0 = real, 1 = fake
 |----------|-------------|
 | [`01_data_preprocessing.ipynb`](Notebooks/01_data_preprocessing.ipynb) | Video frame extraction with OpenCV, image transforms, balanced subset sampling, stratified train/val/test splits (80/10/10) |
 | [`02_model_training.ipynb`](Notebooks/02_model_training.ipynb) | Pretrained ViT loading, backbone freezing, custom MLP head, training loop with mixed precision, early stopping, and checkpoint saving |
-| [`03_evaluation.ipynb`](Notebooks/03_evaluation.ipynb) | Comprehensive metrics (accuracy, precision, recall, F1, ROC AUC, PR AUC), confusion matrices, ROC/PR curves, prediction distributions |
+| [`03_evaluation.ipynb`](Notebooks/03_evaluation.ipynb) | Comprehensive metrics (accuracy, precision, recall, F1, ROC AUC, PR AUC), confusion matrices, ROC/PR curves |
 | [`04_explainability.ipynb`](Notebooks/04_explainability.ipynb) | Grad-CAM and Attention Rollout visualizations, real vs. fake comparative analysis, heatmap overlays |
 
 ## Explainability
