@@ -30,8 +30,8 @@ frames/
 videos/
 
 # Model artifacts (large files)
-*.pt
 *.pth
+*.pt
 *.ckpt
 *.bin
 
