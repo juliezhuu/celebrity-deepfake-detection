@@ -1,7 +1,6 @@
 """
 Celebrity Deepfake Detection
 =============================
-
 A deep learning pipeline for detecting celebrity deepfakes using a fine-tuned
 Vision Transformer (ViT) with Grad-CAM and Attention Rollout for explainability.
 """
