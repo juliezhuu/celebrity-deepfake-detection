@@ -2,17 +2,18 @@
 Data loading and preprocessing utilities for the deepfake detection pipeline.
 
 Handles frame extraction from videos, image transforms, dataset creation,
-and stratified train/validation/test splitting.
+as well as stratified train/validation/test splitting.
 """
+
 
 import os
 import glob
 import numpy as np
 import cv2
+from tqdm import tqdm
 from torch.utils.data import DataLoader, Subset
 from torchvision import datasets, transforms
 from sklearn.model_selection import train_test_split
-from tqdm import tqdm
 
 
 # ImageNet normalization constants
