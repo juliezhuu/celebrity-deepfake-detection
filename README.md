@@ -15,7 +15,7 @@
 
 ---
 
-<img src="assets/pipeline_overview.png" alt="Pipeline Overview" width="800"/>
+<img src="assets/pipeline_overview.png" alt="Pipeline Overview" width="600"/>
 
 </div>
 
@@ -243,7 +243,7 @@ This project was developed as part of a team for the Advanced Machine Learning c
 - Implementation of explainability analysis (Grad-CAM, Attention Rollout)
 - Code refactoring and documentation
 
-*Special thanks to my teammates for their collaboration and to Dr. Joydeep Ghosh for his guidance.*
+*Special thanks to my teammates for their collaboration.*
 
 ## License
 
