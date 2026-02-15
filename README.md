@@ -234,17 +234,16 @@ heatmap = generate_rollout_heatmap(rollout)
 - Li, Y., Yang, X., Sun, P., Qi, H., & Lyu, S. (2020). *Celeb-DF: A Large-Scale Challenging Dataset for DeepFake Forensics.*
 - Dosovitskiy, A., et al. (2021). *An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale.* ICLR.
 
-## Team
+## Team & Acknowledgments
 
-| Name | Contribution |
-|------|-------------|
-| **Chris Breton** | Data acquisition & preprocessing, frame extraction pipeline |
-| **Sarvesh Miskin** | Transfer learning model setup, ViT configuration, MLP head |
-| **Keenan J Hui** | Hyperparameter tuning, evaluation metrics, visualization |
-| **Julian Lu** | Explainability analysis, Grad-CAM, Attention Rollout |
-| **Julie Zhu** | Problem framing, literature review, report integration, project coordination |
+This project was developed as part of a team for the Advanced Machine Learning course (MSBA Program, UT Austin). My primary contributions included:
 
-*Completed as part of the Advanced Machine Learning course (MSBA Program) under the guidance of Dr. Joydeep Ghosh.*
+- Project framing and literature review
+- Report integration and project coordination
+- Implementation of explainability analysis (Grad-CAM, Attention Rollout)
+- Code refactoring and documentation
+
+*Special thanks to my teammates for their collaboration and to Dr. Joydeep Ghosh for his guidance.*
 
 ## License
 
