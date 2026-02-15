@@ -17,7 +17,6 @@ LABEL2ID = {"real": 0, "fake": 1}
 # Default pretrained model
 DEFAULT_MODEL_NAME = "prithivMLmods/Deep-Fake-Detector-v2-Model"
 
-
 class MLPHead(nn.Module):
     """
     Custom Multi-Layer Perceptron classification head for the Vision Transformer.
