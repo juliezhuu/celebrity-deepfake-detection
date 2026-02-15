@@ -15,7 +15,7 @@
 
 ---
 
-<img src="assets/pipeline_overview.png" alt="Pipeline Overview" width="600"/>
+<img src="assets/pipeline_overview.png" alt="Pipeline Overview" width="400"/>
 
 </div>
 
