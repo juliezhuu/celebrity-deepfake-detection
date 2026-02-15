@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔍 Celebrity Deepfake Detection
+# Celebrity Deepfake Detection
 
 ### Transfer Learning & Explainability for Realistic Face Manipulations
 
@@ -11,7 +11,7 @@
 
 *A deep learning pipeline for detecting celebrity deepfakes using a fine-tuned Vision Transformer (ViT), with Grad-CAM and Attention Rollout for model interpretability.*
 
-[Overview](#-overview) · [Results](#-results) · [Architecture](#-architecture) · [Getting Started](#-getting-started) · [Notebooks](#-notebooks) · [Explainability](#-explainability)
+[Overview](#overview) · [Results](#results) · [Architecture](#architecture) · [Getting Started](#getting-started) · [Notebooks](#notebooks) · [Explainability](#explainability)
 
 ---
 
@@ -19,7 +19,7 @@
 
 </div>
 
-## 📋 Overview
+## Overview
 
 Recent advances in generative models have made deepfake images increasingly realistic and accessible. While these technologies enable creative applications, they also pose serious societal risks—including misinformation, identity misuse, and reputational harm—particularly for public figures whose images are widely available online.
 
@@ -27,13 +27,13 @@ This project investigates **celebrity deepfake image detection** using a **trans
 
 ### Key Highlights
 
-- 🧠 **Transfer Learning** — Fine-tuned pretrained [Deep-Fake-Detector-v2](https://huggingface.co/prithivMLmods/Deep-Fake-Detector-v2-Model) ViT model
-- 🎯 **76.4% Accuracy** on the challenging Celeb-DF v2 benchmark
-- 🔬 **Explainability** — Grad-CAM & Attention Rollout visualizations reveal what the model "sees"
-- ⚡ **Efficient Training** — Frozen backbone + custom MLP head with only ~395K trainable parameters
-- 📊 **Comprehensive Evaluation** — ROC curves, PR curves, confusion matrices, and per-class metrics
+- **Transfer Learning** — Fine-tuned pretrained [Deep-Fake-Detector-v2](https://huggingface.co/prithivMLmods/Deep-Fake-Detector-v2-Model) ViT model
+- **76.4% Accuracy** on the challenging Celeb-DF v2 benchmark
+- **Explainability** — Grad-CAM & Attention Rollout visualizations reveal what the model "sees"
+- **Efficient Training** — Frozen backbone + custom MLP head with only ~395K trainable parameters
+- **Comprehensive Evaluation** — ROC curves, PR curves, confusion matrices, and per-class metrics
 
-## 🚀 Results
+## Results
 
 ### Performance Metrics
 
@@ -65,7 +65,7 @@ This project investigates **celebrity deepfake image detection** using a **trans
 
 *Attention rollout visualization comparing real vs. fake predictions. Warmer regions indicate stronger influence on the model's decision.*
 
-## 🏗 Architecture
+## Architecture
 
 ### Model Pipeline
 
@@ -97,7 +97,7 @@ Video Frames → Resize (224×224) → Normalize (ImageNet) → ViT Backbone (Fr
 | Early Stopping | Patience = 3 |
 | Mixed Precision | FP16 (AMP) |
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 celebrity-deepfake-detection/
@@ -127,7 +127,7 @@ celebrity-deepfake-detection/
             └── fake/
 ```
 
-## 🛠 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -174,7 +174,7 @@ prediction = model(pixel_values=image_tensor)
 label = prediction.logits.argmax(dim=1)  # 0 = real, 1 = fake
 ```
 
-## 📓 Notebooks
+## Notebooks
 
 | Notebook | Description |
 |----------|-------------|
@@ -183,7 +183,7 @@ label = prediction.logits.argmax(dim=1)  # 0 = real, 1 = fake
 | [`03_evaluation.ipynb`](Notebooks/03_evaluation.ipynb) | Comprehensive metrics (accuracy, precision, recall, F1, ROC AUC, PR AUC), confusion matrices, ROC/PR curves, prediction distributions |
 | [`04_explainability.ipynb`](Notebooks/04_explainability.ipynb) | Grad-CAM and Attention Rollout visualizations, real vs. fake comparative analysis, heatmap overlays |
 
-## 🔬 Explainability
+## Explainability
 
 Understanding *why* a deepfake detector makes its decisions is essential for both trust and forensic reliability. We apply two attention-based visualization techniques:
 
@@ -207,12 +207,12 @@ heatmap = generate_rollout_heatmap(rollout)
 
 ### Key Findings
 
-- ✅ The model attends to **meaningful facial regions** (eyes, nose, mouth boundaries)
-- ✅ It largely avoids relying on **irrelevant background features**
-- ⚠️ Misclassifications often correspond to **diffuse or noisy attention patterns**
-- 🔍 Fake images tend to show **different attention distributions** around facial boundaries compared to real images
+- The model attends to **meaningful facial regions** (eyes, nose, mouth boundaries)
+- It largely avoids relying on **irrelevant background features**
+- Misclassifications often correspond to **diffuse or noisy attention patterns**
+- Fake images tend to show **different attention distributions** around facial boundaries compared to real images
 
-## 📊 Dataset
+## Dataset
 
 ### Celeb-DF v2
 
@@ -227,14 +227,14 @@ heatmap = generate_rollout_heatmap(rollout)
 | **Balanced Subset** | 5,000 frames (2,500 per class) |
 | **Split** | 80% train / 10% val / 10% test (stratified) |
 
-## 📚 References
+## References
 
 - Kumar, P., Kumar, M. K., & Sharma, H. K. (2023). *A GAN-Based Model of Deepfake Detection in Social Media.* Procedia Computer Science.
 - Nirkin, Y., Keller, Y., & Hassner, T. (2020). *DeepFake Detection Based on the Discrepancy Between the Face and its Context.*
 - Li, Y., Yang, X., Sun, P., Qi, H., & Lyu, S. (2020). *Celeb-DF: A Large-Scale Challenging Dataset for DeepFake Forensics.*
 - Dosovitskiy, A., et al. (2021). *An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale.* ICLR.
 
-## 👥 Team
+## Team
 
 | Name | Contribution |
 |------|-------------|
@@ -246,7 +246,7 @@ heatmap = generate_rollout_heatmap(rollout)
 
 *Completed as part of the Advanced Machine Learning course (MSBA Program) under the guidance of Dr. Joydeep Ghosh.*
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
@@ -254,6 +254,6 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 <div align="center">
 
-**[📖 Read the Full Article on Medium](https://medium.com/@juliezhu)** · **[🔗 View on GitHub](https://github.com/juliezhuu/celebrity-deepfake-detection)**
+**[Read the Full Article on Medium](https://medium.com/@juliezhu)** · **[View on GitHub](https://github.com/juliezhuu/celebrity-deepfake-detection)**
 
 </div>

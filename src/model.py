@@ -137,7 +137,7 @@ def load_trained_model(
     model.load_state_dict(clean_state_dict, strict=False)
     model.eval()
 
-    print(f"✅ Model loaded from: {checkpoint_path}")
+    print(f"Model loaded from: {checkpoint_path}")
     print(f"   Checkpoint val accuracy: {checkpoint.get('val_acc', 'N/A')}")
 
     return model, processor

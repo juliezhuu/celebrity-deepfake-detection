@@ -252,13 +252,13 @@ def train_model(
                 "val_loss": val_loss,
                 "history": history,
             }, save_path)
-            print(f"✅ New best model saved (Val Acc: {val_acc:.4f})")
+            print(f"New best model saved (Val Acc: {val_acc:.4f})")
         else:
             patience_counter += 1
-            print(f"⚠️  No improvement ({patience_counter}/{patience})")
+            print(f"No improvement ({patience_counter}/{patience})")
             if patience_counter >= patience:
-                print("🛑 Early stopping triggered!")
+                print("Early stopping triggered!")
                 break
 
-    print(f"\n✅ Training complete — Best Val Acc: {best_val_acc:.4f}")
+    print(f"\nTraining complete — Best Val Acc: {best_val_acc:.4f}")
     return history
